@@ -2,7 +2,7 @@
 title: 一年七次特会
 description: 
 published: true
-date: 2026-11-28T13:50:50.969Z
+date: 2026-12-03T03:54:34.657Z
 tags: 
 editor: markdown
 dateCreated: 2023-04-26T13:49:42.409Z
@@ -24,7 +24,6 @@ dateCreated: 2023-04-26T13:49:42.409Z
 
 ### 更多内容请进入： [Paul’s Notion](https://mygoodland.notion.site/Paul-s-NOTION-117eeafd285445828856f7d6be113607?pvs=4) 
 ### 神子民生命的供应： http://107.149.135.93/
-### 友情链接：https://www.canvan.top
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1P8709Z16T"></script>
