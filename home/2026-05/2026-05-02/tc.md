@@ -2,13 +2,21 @@
 title: 07---第二周 · 听抄
 description: 听抄信息
 published: true
-date: 2026-12-04T23:28:04.086Z
+date: 2026-12-06T08:17:07.476Z
 tags: 2026-05
 editor: markdown
 dateCreated: 2026-12-04T23:28:04.086Z
 ---
 
 <h1 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;"><span style="color: #cf5148">第二篇&emsp;亚伯拉罕的神见于祂对待亚伯拉罕的事</span></h1>
+
+
+<h3 style="background-color: #e5f2fc; padding: 3px 6px; border-radius: 4px;">🔊🔊<u>讲台音频</u></h3>
+
+<audio id="audio" controls="" preload="none">
+      <source id="mp3" src="/2026-05/msg/tc2.mp3">
+</audio>
+---
 
 <h3 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;">&emsp;&emsp;感谢主，为了这一次，为了这一个奇妙的名，这个奇妙的主题—亚伯拉罕的神、以撒的神和雅各的神。弟兄们，这里有一个钻石，讲到神的经纶，是可以从许多不同的角度来观看，但是我们在这里是有一个特别的角度，是奇妙的，就是在祂的名里来看祂，在祂的名里，我们看见神整个的经纶，亚伯拉罕的神、以撒的神、雅各的神，三一神，是三一神。</h3>
 
