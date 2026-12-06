@@ -2,13 +2,21 @@
 title: 07---第三周 · 听抄
 description: 听抄信息
 published: true
-date: 2026-12-04T23:29:08.752Z
+date: 2026-12-06T08:16:32.658Z
 tags: 2026-05
 editor: markdown
 dateCreated: 2026-12-04T23:29:08.752Z
 ---
 
 <h1 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;"><span style="color: #cf5148">第三篇&emsp;两个妇人的寓意</span></h1>
+
+
+<h3 style="background-color: #e5f2fc; padding: 3px 6px; border-radius: 4px;">🔊🔊<u>讲台音频</u></h3>
+
+<audio id="audio" controls="" preload="none">
+      <source id="mp3" src="/2026-05/msg/tc3.mp3">
+</audio>
+---
 
 <h3 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;">&emsp;&emsp;弟兄们，赞美主！前两篇的信息，实在叫我觉得喜乐。为着这一次训练，我不知道你觉得怎么样，我实在感谢主。我们能够来到阿姆斯特丹一同有训练，训练意思就是一种成全，我觉得我们实在需要受成全，用训练的方式受成全。盼望我们三天在一起，让主对我们说话，使我们能得着益处，这可以说是一个非常特别的题目。</h3>
 
