@@ -2,13 +2,21 @@
 title: 07---第五周 · 听抄
 description: 听抄信息
 published: true
-date: 2026-12-04T23:30:47.399Z
+date: 2026-12-06T08:16:07.608Z
 tags: 2026-05
 editor: markdown
 dateCreated: 2026-12-04T23:30:47.399Z
 ---
 
 <h1 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;"><span style="color: #cf5148">第五篇&emsp;过享受恩典的生活，使神喜悦</span></h1>
+
+
+<h3 style="background-color: #e5f2fc; padding: 3px 6px; border-radius: 4px;">🔊🔊<u>讲台音频</u></h3>
+
+<audio id="audio" controls="" preload="none">
+      <source id="mp3" src="/2026-05/msg/tc5.mp3">
+</audio>
+---
 
 <h3 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;">&emsp;&emsp;弟兄们，觉得我要跟你们分享，我们这一次一同聚集在一起，我觉得我们在这里有见证人如同云彩围着我们，一同来进入这样的话。知道当我们来读到希伯来十一章时候，在这里有信的见证人，有亚伯拉罕、以撒、雅各，连同许多其他的人。我们发现在十一章末了那里说，因为神已经为我们预备了更美的城，若没有我们，若没有我们，就不能完全。这些旧约里信心的伟人们，他们经历了许多苦难，逼迫，甚至殉道，他们还是需要我们这些新约的信徒们。即使现在他们仍然围绕着我们，正如十二章一节所说，“所以，我们既有这许多的见证人，如同云彩围着我们”，这就是我们在十一章所说的，这些见证人如同云彩围着我们，“就当脱去各样的重担，和容易缠累我们的罪，凭着忍耐奔那摆在我们前头的赛程。”</h3>
 
