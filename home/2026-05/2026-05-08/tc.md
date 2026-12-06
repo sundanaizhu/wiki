@@ -2,13 +2,21 @@
 title: 07---第八周 · 听抄
 description: 听抄信息
 published: true
-date: 2026-12-04T23:33:15.171Z
+date: 2026-12-06T08:17:18.100Z
 tags: 2026-05
 editor: markdown
 dateCreated: 2026-12-04T23:33:15.171Z
 ---
 
 <h1 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;"><span style="color: #cf5148">第八篇&emsp;成熟的过程</span></h1>
+
+
+<h3 style="background-color: #e5f2fc; padding: 3px 6px; border-radius: 4px;">🔊🔊<u>讲台音频</u></h3>
+
+<audio id="audio" controls="" preload="none">
+      <source id="mp3" src="/2026-05/msg/tc8.mp3">
+</audio>
+---
 
 <h3 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;">&emsp;&emsp;在这一堂我们要继续来看另外一个部分，说到雅各，就是成熟的过程。严格来说，成熟不是本身自己的一种经历，事实上是一个结果，是一系列的经历所带进的结果。所以，我们之前到现在所看到的一切，关于雅各的事，从他从前如何，他是抓夺者，诡诈的人；然后得见神的梦，在伯特利；经过许多的对付、破碎；这是我们在上一篇信息看过的，其结果就是成熟，这是目标。破碎不是目标，一切的对付不是目标，成熟是目标。所以在我们所看见的雅各经过的过程中，他必须经过这些，使他能达到成熟的地步。我们不能说，我要成熟，明天或者今天晚上就成熟了，你必须经过一段过程，一段历程。神的生命，从我们接受这生命开始，就有一个起初的阶段，在我们重生的时候，当将祂的生命种在我们里面，那是起初的阶段。在这起初阶段后，也经过发展的阶段，就是长大的阶段。然后借着许多的长大，就达到成熟的阶段。每一种生命都是这样，有起初的阶段，起始、起初；发展，也就是生长的阶段；也会有成熟的阶段，也就是终结的阶段。</h3>
 
