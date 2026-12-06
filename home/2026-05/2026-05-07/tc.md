@@ -2,13 +2,21 @@
 title: 07---第七周 · 听抄
 description: 听抄信息
 published: true
-date: 2026-12-04T23:32:29.001Z
+date: 2026-12-06T08:16:20.859Z
 tags: 2026-05
 editor: markdown
 dateCreated: 2026-12-04T23:32:29.001Z
 ---
 
 <h1 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;"><span style="color: #cf5148">第七篇&emsp;蒙拣选、受对付、被破碎</span></h1>
+
+
+<h3 style="background-color: #e5f2fc; padding: 3px 6px; border-radius: 4px;">🔊🔊<u>讲台音频</u></h3>
+
+<audio id="audio" controls="" preload="none">
+      <source id="mp3" src="/2026-05/msg/tc7.mp3">
+</audio>
+---
 
 <h3 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;">&emsp;&emsp;弟兄们，这一次这一堂第七篇的篇题并不是那么令人喜欢。我们要来说到雅各，昨天我们说到那个梦，伯特利的梦，那岂不是很美妙么？但是，下面一篇是成熟的过程，还有末了一篇祝福。但是我的分，第七篇就是蒙拣选，那还不错，但是还要受对付、被破碎。</h3>
 
