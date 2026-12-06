@@ -2,13 +2,21 @@
 title: 07---第六周 · 听抄
 description: 听抄信息
 published: true
-date: 2026-12-04T23:31:36.318Z
+date: 2026-12-06T08:16:44.126Z
 tags: 2026-05
 editor: markdown
 dateCreated: 2026-12-04T23:31:36.317Z
 ---
 
 <h1 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;"><span style="color: #cf5148">第六篇&emsp;伯特利的梦</span></h1>
+
+
+<h3 style="background-color: #e5f2fc; padding: 3px 6px; border-radius: 4px;">🔊🔊<u>讲台音频</u></h3>
+
+<audio id="audio" controls="" preload="none">
+      <source id="mp3" src="/2026-05/msg/tc6.mp3">
+</audio>
+---
 
 <h3 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;">&emsp;&emsp;在这一篇信息，我们要进入一个新的段落—雅各的段落。今天下午我们要来领会并来看见，甚至来经历雅各的神，这是一个大的描述。我相信这篇信息对我们会很有亮光，将我们带进对雅各的神的经历里。我想这篇信息是非常特别的，在纲要，到目前为止，这次训练实在是满了主的膏油。我觉得能在这里真的是特权，我们能够在欧洲有这一次训练，让欧洲各地的弟兄们一同聚集，也是何等的好。我也信这一次所释放的供应的这些话语对我们也是非常有帮助。</h3>
 
