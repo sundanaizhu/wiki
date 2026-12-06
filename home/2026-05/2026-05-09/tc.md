@@ -2,13 +2,21 @@
 title: 07---第九周 · 听抄
 description: 听抄信息
 published: true
-date: 2026-12-04T23:34:03.728Z
+date: 2026-12-06T08:17:31.992Z
 tags: 2026-05
 editor: markdown
 dateCreated: 2026-12-04T23:34:03.728Z
 ---
 
 <h1 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;"><span style="color: #cf5148">第九篇&emsp;祝　福</span></h1>
+
+
+<h3 style="background-color: #e5f2fc; padding: 3px 6px; border-radius: 4px;">🔊🔊<u>讲台音频</u></h3>
+
+<audio id="audio" controls="" preload="none">
+      <source id="mp3" src="/2026-05/msg/tc9.mp3">
+</audio>
+---
 
 <h3 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;">&emsp;&emsp;主耶稣，我们的心满了感谢和赞美，我们为着已过的这几天，何等赞美你。谢谢你向我们这样的心敞开，向我们启示你心中的秘密，为我们开启亚伯拉罕、以撒、雅各的神。主，我们何等敬拜你，感谢你。在这最后一堂聚会，我们还要从你有所领受，与我们同在，将你自己供应到我们里面。我们不仅要你的同在，我们要你自己。主啊，祝福你的恢复，甚至我们为着你亲爱的恢复祷告，愿这些话，这个异象，这所有的信息，能够分赐并穿透整个恢复。主啊，我们需要你。我们一无所是，我们在这里都是雅各，我们何等需要你。我们需要这些经历，我们需要这个过程。我们也为此向你敞开，我们为此降卑自己。谢谢你借着这分职事向我们光照，我们再一次献上自己。愿你成就这一切，在我们身上完成这一切，主，我们在这里，我们在你的手中，作成你的伯特利，在全地上。阿们。</h3>
 
