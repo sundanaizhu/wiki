@@ -2,13 +2,21 @@
 title: 07---第一周 · 听抄
 description: 听抄信息
 published: true
-date: 2026-12-04T23:13:21.910Z
+date: 2026-12-06T08:09:15.324Z
 tags: 2026-05
 editor: markdown
 dateCreated: 2026-12-04T22:56:14.320Z
 ---
 
 <h1 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;"><span style="color: #cf5148">第一篇&emsp;认识并经历亚伯拉罕的神、以撒的神和雅各的神，而成为神的以色列</span></h1>
+
+
+<h3 style="background-color: #e5f2fc; padding: 3px 6px; border-radius: 4px;">🔊🔊<u>讲台音频</u></h3>
+
+<audio id="audio" controls="" preload="none">
+      <source id="mp3" src="/2026-05/msg/tc1.mp3">
+</audio>
+---
 
 <h3 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;">&emsp;&emsp;主耶稣，我们感谢你把我们召聚在欧洲这里，有这样的训练，我们把这三天奉献给你，训练我们，成全我们。主啊，更多得着我们。我们呼喊你这位亚伯拉罕、以撒、雅各的神。这个周末向我们显现，向我们注入。我们在这里作敞开的器皿，主啊，将你的心头的愿望向我们开启，让你为你自己得着一班子民，是你私有的产业。主啊，击败你的仇敌，得着神的以色列。主啊，成就这事！我们求你赐给我们清明的天，在这三天里面捆绑仇敌，为我们捆绑仇敌，让他在这里没有地位，没有立场，没有任何的机会。主啊，我们将全人向你敞开，让你的话能够在我们里面有自由的通路，得着立场，使这三个人物一切的经历能够构成在我们里面，使我们成为这个团体人，保守我们与你成为一灵，阿们。</h3>
 
