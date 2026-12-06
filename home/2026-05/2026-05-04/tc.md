@@ -2,13 +2,21 @@
 title: 07---第四周 · 听抄
 description: 听抄信息
 published: true
-date: 2026-12-04T23:29:58.322Z
+date: 2026-12-06T08:16:55.315Z
 tags: 2026-05
 editor: markdown
 dateCreated: 2026-12-04T23:29:58.322Z
 ---
 
 <h1 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;"><span style="color: #cf5148">第四篇&emsp;献上以撒并经历神是叫死人复活的神</span></h1>
+
+
+<h3 style="background-color: #e5f2fc; padding: 3px 6px; border-radius: 4px;">🔊🔊<u>讲台音频</u></h3>
+
+<audio id="audio" controls="" preload="none">
+      <source id="mp3" src="/2026-05/msg/tc4.mp3">
+</audio>
+---
 
 <h3 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;">&emsp;&emsp;阿们，弟兄们，弟兄们，感谢主！我只觉得主的确是在我们这里向我们说话，并且我们也感觉到我们在这里领受这话，我们在这里所领受的正是主向我们说的话。今天早晨我愿意再提醒你们，这一次我们是说到亚伯拉罕、以撒、雅各的神。在今天我们会有最后一篇说到亚伯拉罕的信息，然后第二堂会说到以撒，第三堂会开始说到雅各，这是何等的享受。我们仰望主的说话，也使我们能够继续地领受。</h3>
 
