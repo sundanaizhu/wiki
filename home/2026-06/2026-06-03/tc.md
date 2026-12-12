@@ -2,13 +2,21 @@
 title: 07---第三周 · 听抄
 description: 听抄信息
 published: true
-date: 2026-12-11T07:55:10.723Z
+date: 2026-12-12T08:59:30.594Z
 tags: 2026-06
 editor: markdown
 dateCreated: 2026-12-11T07:55:10.723Z
 ---
 
 <h1 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;"><span style="color: #cf5148">第三篇&emsp;雅歌的第三阶段—蒙呼召活在升天里，作复活里的新造</span></h1>
+
+
+<h3 style="background-color: #e5f2fc; padding: 3px 6px; border-radius: 4px;">🔊🔊<u>讲台音频</u></h3>
+
+<audio id="audio" controls="" preload="none">
+      <source id="mp3" src="/2026-06/msg/tc3.mp3">
+</audio>
+---
 
 <h3 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;">&emsp;&emsp;我相信在我们许多人里面有一种的感觉，就是主回来已经临近了。事实上，我相信在主全地上的众儿女中间有这样的一种感觉。在二Ｏ二三年，也就差不多是三年半之前，这七次节期的第一个，就是国际华语特会，那一次的总题是“为着主的再来把我们自己预备好”，从那之后，如果你考虑我们所有的这每年的七次节期，有许多次都跟这个主题，或者是说有一些的交通都跟这个主题有关。一年半之前，在国殇节的整个特会都是说到新妇的预备。</h3>
 
