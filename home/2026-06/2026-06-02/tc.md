@@ -2,13 +2,21 @@
 title: 07---第二周 · 听抄
 description: 听抄信息
 published: true
-date: 2026-12-11T07:54:17.051Z
+date: 2026-12-12T08:59:17.842Z
 tags: 2026-06
 editor: markdown
 dateCreated: 2026-12-11T07:54:17.051Z
 ---
 
 <h1 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;"><span style="color: #cf5148">第二篇&emsp;雅歌的第二阶段—蒙呼召借与十字架合一脱离己</span></h1>
+
+
+<h3 style="background-color: #e5f2fc; padding: 3px 6px; border-radius: 4px;">🔊🔊<u>讲台音频</u></h3>
+
+<audio id="audio" controls="" preload="none">
+      <source id="mp3" src="/2026-06/msg/tc2.mp3">
+</audio>
+---
 
 <h3 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;">&emsp;&emsp;主耶稣，我们爱你。我们爱你，因为你先爱了我们。主啊，谢谢你吸引了我们。哦，主耶稣！今天更多地来吸引我们，以个人的方式并以团体的方式来吸引我们，叫我们这一天是追求你的，这一整天是爱你的。主啊，我们愿听你的呼召。我们祷告你会覆罩我们，祷告你会向我们显现，谢谢你叫我们得满足，我们现在为你的满足而祷告，愿你的心意得满足。阿们。</h3>
 
