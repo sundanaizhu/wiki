@@ -2,13 +2,21 @@
 title: 07---第四周 · 听抄
 description: 听抄信息
 published: true
-date: 2026-12-11T07:56:03.628Z
+date: 2026-12-12T08:59:41.187Z
 tags: 2026-06
 editor: markdown
 dateCreated: 2026-12-11T07:56:03.628Z
 ---
 
 <h1 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;"><span style="color: #cf5148">第四篇&emsp;雅歌的第四阶段—蒙更厉害的呼召，借复活后的十字架，在幔内生活</span></h1>
+
+
+<h3 style="background-color: #e5f2fc; padding: 3px 6px; border-radius: 4px;">🔊🔊<u>讲台音频</u></h3>
+
+<audio id="audio" controls="" preload="none">
+      <source id="mp3" src="/2026-06/msg/tc4.mp3">
+</audio>
+---
 
 <h3 style="background-color: #e8f1ec; padding: 3px 6px; border-radius: 4px;">&emsp;&emsp;圣徒们，这个周末你们在这里，难道不觉得喜乐么？我们来看雅歌这卷美妙的书。正如我们Ricky弟兄昨天晚上所提的，我也有同样的感觉。主把我们带到这卷书乃是在一个正确的时候。我们来到这个时代的末了，主是极有负担要来预备祂的新妇。这卷书雅歌是为着预备新妇最佳的一卷书。雅歌要预备我们，来迎接我们的羔羊—新郎，预备这个婚宴。在已过许多世纪，圣经教师、解经家都试图要来阐释雅歌这卷书，你们可以稍微去浏览一下，但是大部分的人都是留在这样一个范围，就是说这卷书是讲到爱，讲到与主的关系，讲到神与人，还有基督与召会之间的关系，这是讲得不错。的确雅歌这卷书，是一个爱情，爱的故事，但这不仅仅是一个爱的故事。就如我们在前三篇信息中所看见的，在这个爱的关系里，这二者—君王以及乡村的女子，他们相爱。然后佳偶就开始追求他，也受他的吸引，要追求他以得满足。这就开启了许多阶段的发展、长大，甚至在她里面有变化，而至终达到成熟。</h3>
 
